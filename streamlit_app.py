@@ -15,7 +15,7 @@ def load_models():
     
     sklearn_files = [
         ("ML1_LR.pkl", "Logistic Regression"),
-        ("ML4_Bagging.pkl", "Random Forest"),
+        ("ML4_Bagging.pkl", "Bagging"),
         ("ML5_Stacking.pkl", "Stacking"),
         ("ML6_NN.keras", "Neuroal Network")
     ]
